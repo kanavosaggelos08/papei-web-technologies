@@ -1,0 +1,332 @@
+<!DOCTYPE html>
+<html lang="el">
+<head>
+    <meta charset="utf-8">
+    <title>Το Ηλιακό μας Σύστημα - Εργαστήριο 2</title>
+    
+    <meta name="description" content="Εκπαιδευτικός δικτυακός τόπος για το ηλιακό σύστημα.">
+    <meta name="keywords" content="Διάστημα, Πλανήτες, Ήλιος, Γαλαξίας, HTML5">
+    <meta name="author" content="Άγγελος Κανάβος">
+    
+    <style>
+        /* Βασική Μορφοποίηση βάσει ύλης */
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #0b0c10;
+            color: #c5c6c7;
+            margin: 0;
+            padding: 0;
+        }
+
+        header {
+            background-color: #1f2833;
+            color: #66fcf1;
+            text-align: center;
+            padding: 25px;
+            border-bottom: 3px solid #45a29e;
+        }
+
+        nav {
+            background-color: #45a29e;
+            padding: 15px;
+            text-align: center;
+        }
+
+        /* Ψευδο-κλάσεις συνδέσμων */
+        nav a:link, nav a:visited { 
+            color: #ffffff; 
+            text-decoration: none; 
+            margin: 0 15px; 
+            font-weight: bold; 
+        }
+        
+        nav a:hover { 
+            color: #0b0c10; 
+            background-color: #66fcf1; 
+            border-radius: 5px; 
+        }
+        
+        nav a:active { 
+            color: red; 
+        }
+
+        section {
+            padding: 30px;
+            margin: 30px auto;
+            width: 90%; 
+            background-color: #1f2833;
+            border-radius: 10px;
+        }
+
+        h2 {
+            color: #66fcf1;
+            border-bottom: 2px solid #45a29e;
+            padding-bottom: 10px;
+        }
+
+        article {
+            background-color: #151b22;
+            margin-bottom: 25px;
+            padding: 20px;
+            border-radius: 8px;
+        }
+
+        /* Προσωποποιημένα περιγράμματα για κάθε πλανήτη */
+        #sun-info { border: 2px solid #ffcc00; }
+        #mercury-info { border: 2px solid #aaaaaa; }
+        #venus-info { border: 2px solid #ffa500; }
+        #earth-info { border: 2px solid #1e90ff; }
+        #mars-info { border: 2px solid #b22222; }
+        #jupiter-info { border: 2px solid #cd853f; }
+
+        article h3 {
+            color: #ffffff;
+        }
+
+        /* Μορφοποίηση πινάκων */
+        table {
+            width: 100%;
+            margin-top: 15px;
+            background-color: #0b0c10;
+        }
+        th, td {
+            border: 1px solid #45a29e;
+            padding: 12px;
+            text-align: center;
+        }
+        thead {
+            background-color: #45a29e;
+            color: #0b0c10;
+            font-weight: bold;
+        }
+
+        /* CSS-P (Positioning και Z-Index) */
+        .space-container {
+            position: relative;
+            height: 200px;
+            background-color: #000;
+            margin-top: 20px;
+            border: 1px solid #45a29e;
+        }
+
+        .planet-absolute {
+            position: absolute;
+            left: 150px;
+            top: 50px;
+            z-index: 2; 
+            width: 100px;
+        }
+
+        .text-absolute {
+            position: absolute;
+            left: 180px;
+            top: 80px;
+            z-index: 1; 
+            color: #aaaaaa;
+            font-size: 120%;
+        }
+
+        footer {
+            background-color: #0b0c10;
+            text-align: center;
+            padding: 20px;
+            margin-top: 40px;
+            color: #66fcf1;
+        }
+    </style>
+</head>
+
+<body>
+
+    <header id="top">
+        <h1>Ένα ταξίδι στο διάστημα</h1>
+        <p><strong>Προσπαθώντας να κατανοήσουμε το ηλιακό μας σύστημα</strong><br>
+        <sub>Κατασκευή από: Άγγελος Κανάβος</sub></p>
+    </header>
+
+    <nav>
+        <a href="#svg-map">Εικόνα-Χάρτης</a>
+        <a href="#planets">Ουράνια Σώματα</a>
+        <a href="#missions">Αποστολές & Βίντεο</a>
+        <a href="#contact">Επικοινωνία</a>
+    </nav>
+
+    <section id="svg-map">
+        <h2>Εξερεύνηση μέσω Εικόνας-Χάρτη</h2>
+        <p>Κάντε κλικ στα ουράνια σώματα παρακάτω για να μεταφερθείτε στις αντίστοιχες πληροφορίες.</p>
+        
+        <svg width="100%" height="150" style="background-color: #050505; border: 2px solid #45a29e; border-radius: 8px;">
+            <a href="#sun-info">
+                <circle cx="10%" cy="75" r="50" fill="yellow" />
+                <text x="10%" y="80" fill="black" font-weight="bold" text-anchor="middle">Ήλιος</text>
+            </a>
+            <a href="#mercury-info">
+                <circle cx="25%" cy="75" r="15" fill="darkgray" />
+                <text x="25%" y="80" fill="white" font-weight="bold" text-anchor="middle">Ερμής</text>
+            </a>
+            <a href="#venus-info">
+                <circle cx="40%" cy="75" r="28" fill="orange" />
+                <text x="40%" y="80" fill="white" font-weight="bold" text-anchor="middle">Αφροδίτη</text>
+            </a>
+            <a href="#earth-info">
+                <circle cx="55%" cy="75" r="30" fill="dodgerblue" />
+                <text x="55%" y="80" fill="white" font-weight="bold" text-anchor="middle">Γη</text>
+            </a>
+            <a href="#mars-info">
+                <circle cx="70%" cy="75" r="20" fill="firebrick" />
+                <text x="70%" y="80" fill="white" font-weight="bold" text-anchor="middle">Άρης</text>
+            </a>
+            <a href="#jupiter-info">
+                <circle cx="85%" cy="75" r="45" fill="peru" />
+                <text x="85%" y="80" fill="white" font-weight="bold" text-anchor="middle">Δίας</text>
+            </a>
+        </svg>
+    </section>
+
+    <section id="planets">
+        <h2>Τα Ουράνια Σώματα του Συστήματός μας</h2>
+
+        <article id="sun-info">
+            <h3>Ο Ήλιος (Το Άστρο μας)</h3>
+            <p>Ο <strong>Ήλιος</strong> είναι το κεντρικό άστρο του ηλιακού μας συστήματος. Αποτελεί μια σχεδόν τέλεια σφαίρα θερμού πλάσματος και είναι η σημαντικότερη πηγή ενέργειας για τη ζωή στη Γη.</p>
+            <blockquote>"Χωρίς το φως και τη θερμότητα του Ήλιου, η Γη θα ήταν ένας σκοτεινός, παγωμένος κόσμος, ανίκανος να φιλοξενήσει ζωή."</blockquote>
+            <p>Ενδιαφέροντα στοιχεία:</p>
+            <ul style="list-style-type: square; color: #ffcc00;">
+                <li>Αποτελεί το <mark>99.86%</mark> της συνολικής μάζας όλου του ηλιακού συστήματος!</li>
+                <li>Η θερμοκρασία στον πυρήνα του φτάνει περίπου τους 15.000.000<sup>o</sup>C.</li>
+                <li>Αποτελείται κυρίως από Υδρογόνο (H) και Ήλιο (He).</li>
+            </ul>
+        </article>
+        
+        <article id="mercury-info">
+            <h3>Ο Ερμής (Ο πιο κοντινός)</h3>
+            <p>Ο <strong>Ερμής</strong> είναι ο μικρότερος πλανήτης και αυτός που βρίσκεται πιο κοντά στον Ήλιο. Λόγω της έλλειψης ατμόσφαιρας, παρουσιάζει ακραίες θερμοκρασιακές διαφορές ανάμεσα στη μέρα και τη νύχτα.</p>
+            <ul style="list-style-type: circle; color: #aaaaaa;">
+                <li>Θερμοκρασία την ημέρα: έως και 430<sup>o</sup>C. Τη νύχτα πέφτει στους -180<sup>o</sup>C.</li>
+                <li>Δεν έχει φυσικούς δορυφόρους (φεγγάρια).</li>
+                <li>Ολοκληρώνει μια πλήρη περιφορά γύρω από τον Ήλιο σε μόλις 88 γήινες ημέρες.</li>
+            </ul>
+        </article>
+
+        <article id="venus-info">
+            <h3>Η Αφροδίτη (Ο καυτός πλανήτης)</h3>
+            <p>Η <strong>Αφροδίτη</strong> είναι ο δεύτερος πλανήτης από τον Ήλιο. Παρόλο που δεν είναι ο πιο κοντινός, είναι ο πιο ζεστός εξαιτίας του έντονου <em>φαινομένου του θερμοκηπίου</em>. Η ατμόσφαιρά της είναι εξαιρετικά τοξική.</p>
+            <p>Η Αφροδίτη περιστρέφεται με αντίθετη φορά (ανάδρομη περιστροφή) σε σχέση με τους περισσότερους πλανήτες, δηλαδή <ins>ο Ήλιος εκεί ανατέλλει από τη δύση!</ins></p>
+        </article>
+
+        <article id="earth-info">
+            <h3>Η Γη (Ο Πλανήτης μας)</h3>
+            <p>Η <strong>Γη</strong> είναι ο <mark>τρίτος</mark> σε απόσταση πλανήτης από τον Ήλιο. Διαθέτει άφθονο νερό (H<sub>2</sub>O) στην επιφάνειά της.</p>
+            <p>Η θερμοκρασία μπορεί να φτάσει τους 50<sup>o</sup>C στις ερήμους. Αυτό όμως δεν είναι τόσο ενδιαφέρον όσο τα επόμενα facts. Η Γη είναι γεμάτη εκπλήξεις: <small>Ξέρατε ότι η μεγαλύτερη έρημος δεν είναι η Σαχάρα, αλλά η Ανταρκτική;</small></p>
+            
+            <p>Τυπικά χαρακτηριστικά της Γης:</p>
+            <ul style="list-style-type: square; color: #1e90ff;">
+                <li>Μοναδικός πλανήτης που γνωρίζουμε ότι φιλοξενεί ζωή.</li>
+                <li>Έχει έναν φυσικό δορυφόρο, τη Σελήνη.</li>
+                <li>Η ατμόσφαιρα αποτελείται από <del>μόνο οξυγόνο</del> <ins>άζωτο (78%) και οξυγόνο (21%).</ins></li>
+            </ul>
+            <p>Επιπλέον ενδιαφέροντα χαρακτηριστικά:</p>
+            <ol style="list-style-type: decimal; color: #1e90ff;">
+                <li>Υπάρχουν περίπου 8,7 εκατομμύρια είδη ζωντανών οργανισμών.</li>
+                <li>Οι ωκεανοί φιλοξενούν το 80% της ζωής.</li>
+                <li>Είναι ο μόνος (προς το παρόν) πλανήτης που φιλοξενεί τους φοιτητές του ΠΑ.ΠΕΙ.</li>
+            </ol>
+        </article>
+
+        <article id="mars-info">
+            <h3>Ο Άρης (Ο Κόκκινος Πλανήτης)</h3>
+            <p>Ο <strong>Άρης</strong> ονομάζεται "κόκκινος πλανήτης" λόγω του οξειδίου του σιδήρου στην επιφάνειά του. Είναι ο πλανήτης που έχει εξερευνηθεί περισσότερο από ρομποτικά οχήματα (rovers).</p>
+            <table>
+                <caption>Συγκριτικός Πίνακας: Γη vs Άρης</caption>
+                <thead>
+                    <tr>
+                        <th>Χαρακτηριστικό</th>
+                        <th>Γη</th>
+                        <th>Άρης</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>Διάμετρος</td>
+                        <td>12.742 km</td>
+                        <td>6.779 km</td>
+                    </tr>
+                    <tr>
+                        <td>Ατμόσφαιρα</td>
+                        <td>Βαριά (Άζωτο/Οξυγόνο)</td>
+                        <td>Αραιή (Κυρίως CO<sub>2</sub>)</td>
+                    </tr>
+                    <tr>
+                        <td>Δορυφόροι</td>
+                        <td>1 (Σελήνη)</td>
+                        <td>2 (Φόβος, Δείμος)</td>
+                    </tr>
+                </tbody>
+                <tfoot>
+                    <tr>
+                        <td colspan="3" style="font-size: 80%; color: #aaaaaa;">Δεδομένα από επιστημονικές παρατηρήσεις της NASA.</td>
+                    </tr>
+                </tfoot>
+            </table>
+        </article>
+
+        <article id="jupiter-info">
+            <h3>Ο Δίας (Ο Γίγαντας)</h3>
+            <p>Ο <strong>Δίας</strong> είναι ο μεγαλύτερος πλανήτης του συστήματος. Ανήκει στην κατηγορία των <em>αέριων γιγάντων</em> και είναι διάσημος για τη <code>Μεγάλη Ερυθρά Κηλίδα</code>, μια γιγαντιαία καταιγίδα.</p>
+            <p>Διαθέτει τεράστιο αριθμό δορυφόρων, με τους τέσσερις μεγαλύτερους (Ιώ, Ευρώπη, Γανυμήδης, Καλλιστώ) να ανακαλύπτονται από τον Γαλιλαίο.</p>
+        </article>
+        
+        <article>
+            <h3>Το φαινόμενο της Έκλειψης </h3>
+            <div class="space-container">
+                <h2 class="text-absolute">Σελήνη (Κρύβεται)</h2>
+        
+                <div class="planet-absolute" style="background-color: dodgerblue; height: 100px; border-radius: 50%; text-align: center; color: white;">
+                    <br><br>Γη
+                </div>
+            </div>
+        </article>
+    </section>
+
+    <section id="missions">
+        <h2>Διαστημικές Αποστολές</h2>
+        <p>Επιλέξτε ένα από τα παρακάτω θέματα για να προβληθεί το αντίστοιχο βίντεο στο <b>ενσωματωμένο πλαίσιο </b>:</p>
+        
+        <ol type="I">
+            <li><a href="https://www.youtube.com/embed/libKVRa01L8" target="video_frame">Ηλιακό Σύστημα (Γενικά)</a></li>
+            <li><a href="https://www.youtube.com/embed/f-e07n6K3RM" target="video_frame">Προσσελήνωση (Η Σελήνη)</a></li>
+            <li><a href="https://www.youtube.com/embed/uzo0ScxuNmg" target="video_frame">Διεθνής Διαστημικός Σταθμός (ISS)</a></li>
+        </ol>
+
+        <div style="text-align: center; margin-top: 20px;">
+            <iframe name="video_frame" height="450" src="https://www.youtube.com/embed/libKVRa01L8" title="YouTube video player" style="width: 80%; border: 3px solid #45a29e; border-radius: 10px;"></iframe>
+        </div>
+
+        <div style="margin-top: 30px; text-align: center;">
+            <h3>Ηχητικό Ντοκουμέντο (HTML5 Audio)</h3>
+            <audio controls style="width: 50%;">
+                <source src="space_sound.mp3" type="audio/mpeg">
+                Ο εξυπηρετητής σας δεν υποστηρίζει το στοιχείο audio.
+            </audio>
+        </div>
+    </section>
+
+    <section id="contact">
+        <h2>Επικοινωνία</h2>
+        <p> παρέχεται ο παρακάτω σύνδεσμος ηλεκτρονικού ταχυδρομείου.</p>
+        
+        <p style="text-align: center; margin-top: 30px;">
+            <a href="mailto:rosa@unipi.gr?subject=Εργαστήριο%202%20-%20Ηλιακό%20Σύστημα&body=Γεια%20σας,%20σας%20αποστέλλω%20την%20εργασία%20μου.%0A%0AΜε%20εκτίμηση,%0AΆγγελος%20Κανάβος" style="background-color: #66fcf1; color: #0b0c10; padding: 15px 30px; text-decoration: none; font-size: 14pt; font-weight: bold; border-radius: 8px;">
+                Αποστολή Email (Άγγελος Κανάβος)
+            </a>
+        </p>
+    </section>
+
+    <footer>
+        <p>Δημιουργήθηκε από: <strong>Άγγελος Κανάβος</strong></p>
+        <p>Τμήμα Πληροφορικής, Πανεπιστήμιο Πειραιώς</p>
+        <p style="margin-top: 20px;"><a href="#top" style="color: #45a29e; text-decoration: none; font-weight: bold;">&uarr; Επιστροφή στην κορυφή &uarr;</a></p>
+    </footer>
+
+</body>
+</html>
