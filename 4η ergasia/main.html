@@ -1,0 +1,74 @@
+<!DOCTYPE HTML>
+<html>
+    <head>
+        <title>Super market papei</title>
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <meta name="description" content="Super market papei">
+        <meta name="keywords" content="Super market papei">
+        <meta charset="UTF-8">
+        <link rel="stylesheet" href="style.css">
+        <link rel="icon" href="favicon.png" type="image/png">
+    </head>
+    
+    <body>
+         <!-- επικεφαλίδα -->
+         <header>
+            <h1 >Super market papei</h1>
+         </header>
+        
+         <!-- προλογος -->
+        
+        <br><br><br>
+        <!-- φορμα αποθήκης -->
+        <form>
+            <select name="arithmosypo" id="arithmosypo">
+                <option value="0" disabled selected>Επιλέξτε υποκατάστημα</option>
+                <option value="1">1ο υποκατάστημα</option>
+                <option value="2">2ο υποκατάστημα</option>
+                <option value="3">3ο υποκατάστημα</option>
+                <option value="4">4ο υποκατάστημα</option>
+                <option value="5">5ο υποκατάστημα</option>
+            </select>
+            <br><br>
+            <input type="text" name="apothema" id="apothema" placeholder="Αποθεμα">
+            <button type="button" id="button">Υποβολή</button>
+            <br>
+        </form>
+        <br><br><br>
+        <table id="table">         
+            <caption>Αποθήκη</caption>
+            <thead>
+                <tr>
+                    <th>Υποκατάστημα</th>
+                    <th>Απόθεμα</th>
+                </tr>
+            </thead>
+            <tbody id="apothikibody">
+            </tbody>
+        </table>
+        <!-- φορμα πελάτη -->
+        <br><br><br>
+        <div>
+         <p id="prologos"> 
+            Μεγάλη προωθητική ενέργεια σε όλα μας τα καταστήματα!
+            Προλάβαιτε το viral αναψυκτικό , καταχωρήστε
+            τις παραγγελίες σας μεχρι εξαντλήσεως του αποθέματος.
+         </p>
+        </div>
+        <form>
+            <select name="pelathsupo" id="pelathsupo">
+                <option value="0" disabled selected>Επιλέξτε υποκατάστημα</option>
+                <option value="1">1ο υποκατάστημα</option>
+                <option value="2">2ο υποκατάστημα</option>
+                <option value="3">3ο υποκατάστημα</option>
+                <option value="4">4ο υποκατάστημα</option>
+                <option value="5">5ο υποκατάστημα</option>
+            </select><span id="errormsg"></span>
+            <br><br>
+            <input type="text" name="posothtaagoras" id="posothtaagoras" placeholder="ποσότητα αγοράς">
+            <button type="button" id="button2">Υποβολή</button>
+            <br>
+        </form>
+        <script src="script.js"></script>
+    </body>
+</html>
