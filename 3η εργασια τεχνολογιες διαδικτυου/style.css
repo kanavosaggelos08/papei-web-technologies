@@ -1,0 +1,204 @@
+/* 1. Καθολικός επιλογέας */
+* {
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Arial, Helvetica, sans-serif;
+}
+
+/*  υπόβαθρο στη σελίδα */
+body {
+    background: linear-gradient(135deg, #e2e8f0 0%, #f8fafc 100%);
+    color: #1e293b;
+    margin: 25px;
+    min-height: 100vh;
+}
+
+/* 2. Επιλογέας άμεσου απογόνου */
+header > h1 {
+    color: #003366;
+    font-size: 22pt;
+    margin-bottom: 18px;
+    border-left: 5px solid #003366;
+    padding-left: 12px;
+}
+
+/* Ορισμός animation ομαλής εμφάνισης */
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(8px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* Κάρτα φόρμας ευθυγραμμισμένη αριστερά */
+form {
+    background-color: #ffffff;
+    border: 1px solid #cbd5e1;
+    border-top: 6px solid #003366;
+    border-radius: 12px;
+    box-shadow: 0 10px 25px rgba(0, 51, 102, 0.08);
+    padding: 25px;
+    max-width: 680px;
+    margin: 0;
+    animation: fadeIn 0.7s ease-out;
+}
+
+/* 3. Ομαδοποίηση με κόμμα  */
+fieldset, aside#qr-box {
+    border: 1px solid #d1d9e6;
+    border-radius: 10px;
+    background-color: #fafcff;
+    margin-bottom: 18px;
+    padding: 18px;
+    max-width: 680px;
+}
+
+h2 {
+    font-weight: bold;
+    font-size: 11.5pt;
+    color: #ffffff;
+    background-color: #003366;
+    padding: 5px 14px;
+    border-radius: 20px;
+    letter-spacing: 0.3px;
+}
+
+/* 4. Στοίχιση σε δύο στήλες με χρήση της ιδιότητας display*/
+.form-row {
+    display: grid;
+    grid-template-columns: 220px 1fr;
+    align-items: center;
+    gap: 12px;
+    margin-bottom: 12px;
+    padding: 4px 6px;
+    border-radius: 6px;
+    transition: background-color 0.2s ease;
+}
+
+.form-row:hover {
+    background-color: #f1f5f9;
+}
+
+/* 5. Επιλογέας απογόνου  */
+.form-row label {
+    font-weight: 600;
+    font-size: 10.5pt;
+    color: #334155;
+    cursor: help;
+}
+
+/* 6. Επιλογέας χαρακτηριστικού ([]) & Ομαδοποίηση (,) - Γκρι υπόβαθρο εκτός εστίασης[cite: 103, 104] */
+input[type="text"],
+input[type="password"],
+input[type="date"],
+input[type="tel"],
+input[type="email"],
+select {
+    background-color: #e2e8f0; /* Γκρι υπόβαθρο όταν φεύγει ο χρήστης από το πεδίο[cite: 103] */
+    color: #0f172a;
+    border: 2px solid #cbd5e1;
+    border-radius: 7px;
+    padding: 8px 11px;
+    font-size: 10.5pt;
+    outline: none;
+    transition: all 0.25s ease;
+}
+
+/* Διακριτικό hover στα κελιά */
+input[type="text"]:hover,
+input[type="password"]:hover,
+input[type="date"]:hover,
+input[type="tel"]:hover,
+input[type="email"]:hover,
+select:hover {
+    border-color: #94a3b8;
+}
+
+/* Επιλογέας χαρακτηριστικού [required] για τα υποχρεωτικά πεδία[cite: 103, 104] */
+input[required] {
+    border-left: 4px solid #dc2626;
+}
+
+/* Εστίαση (:focus) -> Έντονο πράσινο περίγραμμα[cite: 103] */
+input:focus,
+select:focus {
+    background-color: #ffffff;
+    border: 3px solid #16a34a;
+    box-shadow: 0 0 0 3px rgba(22, 163, 74, 0.18);
+}
+
+/* 7. Επιλογέας γειτονικού στοιχείου (+)[cite: 104] */
+select + input[type="text"] {
+    margin-top: 6px;
+    grid-column: 2;
+}
+
+/* Μοντέρνα κουμπιά Αποστολής & Ακύρωσης[cite: 103] */
+input[type="submit"],
+input[type="reset"] {
+    background-color: #003366;
+    color: #ffffff;
+    font-weight: bold;
+    border: none;
+    border-radius: 8px;
+    padding: 10px 22px;
+    font-size: 11pt;
+    cursor: pointer;
+    box-shadow: 0 3px 8px rgba(0, 51, 102, 0.2);
+    transition: background-color 0.2s ease, transform 0.15s ease;
+}
+
+input[type="submit"]:hover {
+    background-color: #004c99;
+    transform: translateY(-1px);
+}
+
+input[type="submit"] + input[type="reset"] {
+    background-color: #64748b;
+    margin-left: 10px;
+}
+
+input[type="submit"] + input[type="reset"]:hover {
+    background-color: #475569;
+    transform: translateY(-1px);
+}
+
+/* 8. Πλαίσιο QR Code[cite: 104] */
+aside#qr-box {
+    background-color: #ffffff;
+    box-shadow: 0 6px 18px rgba(0, 0, 0, 0.06);
+    margin-top: 18px;
+    text-align: center;
+}
+
+aside#qr-box figure {
+    margin: 0;
+}
+
+aside#qr-box figcaption {
+    margin-top: 8px;
+    font-size: 10pt;
+    color: #475569;
+    font-weight: 600;
+}
+
+/* 9. Όταν η οθόνη γίνει μικρότερη από 500px -> αλλάζει το υπόβαθρο της φόρμας[cite: 104] */
+@media screen and (max-width: 500px) {
+    form {
+        background-color: #dbeafe;
+    }
+
+    .form-row {
+        grid-template-columns: 1fr;
+    }
+}
+
+/* 10. Όταν ο χρήστης έχει dark mode στον φυλλομετρητή -> αντιστροφή χρωμάτων QR κατά 50%[cite: 104] */
+@media (prefers-color-scheme: dark) {
+    aside#qr-box img {
+        filter: invert(50%);
+    }
+}

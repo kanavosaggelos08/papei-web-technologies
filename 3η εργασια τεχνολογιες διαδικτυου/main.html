@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="el">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="author" content="Άγγελος Καναβός">
+    <meta name="description" content="Φόρμα εγγραφής στον ιστότοπο του Τμήματος Πληροφορικής ΠΑΠΕΙ">
+    <meta name="keywords" content="φόρμα, εγγραφή, ΠΑΠΕΙ, Πληροφορική">
+    <meta name="copyright" content="2026, Άγγελος Καναβός">
+    <title>Φόρμα Εγγραφής - Τμήμα Πληροφορικής</title>
+    <link rel="stylesheet" type="text/css" href="style.css">
+    <link rel="icon" href="favicon.ico.png" type="image/png">
+</head>
+<body>
+
+    <header>
+        <h1>Φόρμα Εγγραφής στον Ιστότοπο του Τμήματος</h1>
+    </header>
+
+    <main>
+        <form action="#" method="post">
+
+            <!-- Ομάδα 1: Προσωπικά στοιχεία -->
+            <section class="form-group">
+                <h2>Προσωπικά στοιχεία</h2>
+
+                <div class="form-row">
+                    <label for="role" title="Επιλέξτε την ιδιότητά σας">Τίτλος:</label>
+                    <select name="role" id="role" size="1">
+                        <option value="student">Φοιτητής</option>
+                        <option value="visitor">Θεατής</option>
+                    </select>
+                </div>
+
+                <div class="form-row">
+                    <label for="fname" title="Συμπληρώστε το όνομά σας με ελληνικά γράμματα">Όνομα:</label>
+                    <input type="text" id="fname" name="fname" size="20" maxlength="30" placeholder="π.χ. Άγγελος">
+                </div>
+
+                <div class="form-row">
+                    <label for="lname" title="Συμπληρώστε το επώνυμό σας με ελληνικά γράμματα">Επώνυμο:</label>
+                    <input type="text" id="lname" name="lname" size="20" maxlength="30" placeholder="π.χ. Καναβός">
+                </div>
+
+                <div class="form-row">
+                    <label for="birthdate" title="Επιλέξτε ημερομηνία γέννησης μεταξύ 2008 και 2010">Ημρ. Γέννησης:</label>
+                    <input type="date" id="birthdate" name="birthdate" min="2008-01-01" max="2010-12-31">
+                </div>
+
+                <div class="form-row">
+                    <label for="country" title="Επιλέξτε τη χώρα κατοικίας σας">Χώρα κατοικίας:</label>
+                    <select name="country" id="country" size="1">
+                        <option value="greece" selected>Ελλάδα</option>
+                        <option value="turkey">Τουρκία</option>
+                        <option value="italy">Ιταλία</option>
+                        <option value="albania">Αλβανία</option>
+                        <option value="bulgaria">Βουλγαρία</option>
+                        <option valye="other">Άλλη</option>
+                    </select>
+                    <input size="27" type="text" name="_country" placeholder="Αν επιλέξατε άλλη ,γράψτε την εδώ">
+                </div>
+
+                <div class="form-row">
+                    <label for="marital" title="Επιλέξτε την οικογενειακή σας κατάσταση">Οικογενειακή κατάσταση:</label>
+                    <select name="marital" id="marital" size="1">
+                        <option value="single">Άγαμος</option>
+                        <option value="married">Έγγαμος</option>
+                    </select>
+                </div>
+            </section class="form-group>
+
+            <!-- Ομάδα 2: Στοιχεία επικοινωνίας -->
+            <section class="form-group>
+                <h2>Στοιχεία επικοινωνίας</h2>
+
+                <div class="form-row">
+                    <label for="address" title="Συμπληρώστε την οδό και τον αριθμό κατοικίας (Υποχρεωτικό)">Διεύθυνση: *</label>
+                    <input type="text" id="address" name="address" size="25" maxlength="50" placeholder="π.χ. Καραολή & Δημητρίου 80" required>
+                </div>
+
+                <div class="form-row">
+                    <label for="city" title="Συμπληρώστε την πόλη κατοικίας σας (έως 15 χαρακτήρες)">Πόλη:</label>
+                    <input type="text" id="city" name="city" size="10" maxlength="15" placeholder="π.χ. Πειραιάς">
+                </div>
+
+                <div class="form-row">
+                    <label for="region" title="Συμπληρώστε την περιοχή ή περιφέρειά σας">Περιοχή / Περιφέρεια:</label>
+                    <input type="text" id="region" name="region" size="20" maxlength="30" placeholder="π.χ. Αττική">
+                </div>
+
+                <div class="form-row">
+                    <label for="postal" title="Συμπληρώστε τον πενταψήφιο ταχυδρομικό κώδικα">Ταχ. Κώδικας:</label>
+                    <input type="text" id="postal" name="postal" size="5" maxlength="5" placeholder="π.χ. 18534">
+                </div>
+
+                <div class="form-row">
+                    <label for="phone" title="Συμπληρώστε έναν δεκαψήφιο αριθμό τηλεφώνου">Τηλέφωνο:</label>
+                    <input type="tel" id="phone" name="phone" size="10" maxlength="10" placeholder="π.χ. 2104142000">
+                </div>
+
+                <div class="form-row">
+                    <label for="email" title="Συμπληρώστε μια έγκυρη διεύθυνση ηλεκτρονικού ταχυδρομείου">Email:</label>
+                    <input type="email" id="email" name="email" size="25" maxlength="40" placeholder="π.χ. user@unipi.gr">
+                </div>
+            </section class="form-group>
+
+            <!-- Ομάδα 3: Δημιουργία κωδικού πρόσβασης -->
+            <section class="form-group>
+                <h2>Δημιουργία κωδικού πρόσβασης</h2>
+
+                <div class="form-row">
+                    <label for="username" title="Επιλέξτε ένα μοναδικό όνομα χρήστη (Υποχρεωτικό)">Όνομα χρήστη (username): *</label>
+                    <input type="text" id="username" name="username" size="15" maxlength="20" placeholder="π.χ. p26001" required>
+                </div>
+
+                <div class="form-row">
+                    <label for="password" title="Εισαγάγετε τον κωδικό πρόσβασής σας (Υποχρεωτικό)">Κωδικός πρόσβασης (password): *</label>
+                    <input type="password" id="password" name="password" size="15" maxlength="20" placeholder="Κωδικός πρόσβασης" required>
+                </div>
+
+                <div class="form-row">
+                    <label for="terms" title="Απαιτείται η αποδοχή των όρων για την εγγραφή">Όροι χρήσης:</label>
+                    <div>
+                        <input type="checkbox" id="terms" name="terms" value="accepted" required>
+                        <label for="terms">Έχω διαβάσει και αποδέχομαι τους Όρους &amp; Προϋποθέσεις</label>
+                    </div>
+                </div>
+            </section class="form-group>
+
+            <!-- Κουμπιά Αποστολής και Ακύρωσης -->
+            <div class="form-buttons">
+                <input type="submit" value="Αποστολή">
+                <input type="reset" value="Ακύρωση">
+            </div>
+
+        </form>
+    </main>
+
+    <!-- Πλαίσιο για το QR Code της σελίδας -->
+    <aside id="qr-box">
+        <figure>
+            <img src="qr-code.png.png" alt="QR Code της σελίδας εγγραφής" width="120" height="120">
+            <figcaption>Σαρώστε το QR Code της σελίδας</figcaption>
+        </figure>
+    </aside>
+
+</body>
+</html>
